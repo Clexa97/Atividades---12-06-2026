@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerta Pixel Dex - Blog Gamer</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #1f2933;
+            background: #f2f3f5;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #d62828;
+            color: #fff;
+            padding: 34px 20px;
+            text-align: center;
+            border-bottom: 4px solid #101820;
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 42px;
+        }
+
+        nav {
+            background: #101820;
+            padding: 12px 20px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #fff;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        main {
+            width: min(1100px, calc(100% - 32px));
+            margin: 28px auto;
+            display: grid;
+            grid-template-columns: 1fr 280px;
+            gap: 24px;
+            align-items: start;
+        }
+
+        section, aside {
+            background: #fff;
+            border: 2px solid #101820;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 6px 6px 0 #101820;
+        }
+
+        article {
+            border: 1px solid #d6d9de;
+            border-radius: 8px;
+            background: #f8fafc;
+            margin-top: 14px;
+            padding: 16px;
+        }
+
+        article:last-child {
+            padding-bottom: 0;
+        }
+
+        article h3 {
+            margin: 0 0 8px;
+            color: #101820;
+        }
+
+        aside h2 {
+            margin-top: 0;
+            color: #d62828;
+        }
+
+        footer {
+            background: #101820;
+            color: #fff;
+            text-align: center;
+            padding: 18px;
+        }
+
+        .luzes {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .luz {
+            width: 14px;
+            height: 14px;
+            border: 2px solid #101820;
+            border-radius: 50%;
+            background: #fff;
+        }
+
+        .luz.principal {
+            width: 34px;
+            height: 34px;
+            background: #62c7ff;
+            box-shadow: inset 0 0 0 5px #dff6ff;
+        }
+
+        @media (max-width: 760px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="luzes">
+            <span class="luz principal"></span>
+            <span class="luz"></span>
+            <span class="luz"></span>
+            <span class="luz"></span>
+        </div>
+        <h1>Alerta: Nathan rouba as pautas do blog</h1>
+        <p>Um blog gamer minimalista com registros, memes e zoeiras da comunidade. Cuidado: na resenha, o Nathan aparece e leva todas as materias.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#noticias">Registros</a></li>
+            <li><a href="#fortnite">Fortnite</a></li>
+            <li><a href="#cs">CS</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="noticias">
+            <h2>Entradas recentes</h2>
+            <p>Confira algumas zoeiras sobre Valorant, Fortnite, CS e a lenda do jogador Nathan.</p>
+
+            <article>
+                <h3>Registro 001: Nathan no Valorant</h3>
+                <p>Dizem que quando o Nathan entra no Valorant, o spike planta sozinho e o inimigo ja nasce pedindo remake. No servidor, a zoeira e que ele joga no modo "maior hacker da partida".</p>
+            </article>
+
+            <article id="fortnite">
+                <h3>Registro 002: Nathan no Fortnite</h3>
+                <p>No Fortnite, a lenda conta que o Nathan constroi uma mansao antes do primeiro tiro sair. Se aparece no mapa, todo mundo ja sabe: la vem o "hacker" da zoeira pegando top 1.</p>
+            </article>
+
+            <article id="cs">
+                <h3>Registro 003: Nathan no CS</h3>
+                <p>No CS, falam que o Nathan nem precisa mirar: a mira ja sabe onde o adversario esta. Claro que aqui e so meme do blog, mas no ranking da resenha ele ficou conhecido como o maior hacker desses jogos.</p>
+            </article>
+        </section>
+
+        <aside>
+            <h2>Ranking</h2>
+            <p>1. Nathan no Valorant<br>2. Nathan no Fortnite<br>3. Nathan no CS<br>4. O resto do lobby reclamando</p>
+            <p id="contato"><strong>Contato:</strong> pixeldex@email.com</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Pixel Dex - atividade de semantica em HTML.</p>
+    </footer>
+</body>
+</html>
